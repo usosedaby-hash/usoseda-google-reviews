@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-26T04:12:02.527Z",
+  "generatedAt": "2026-11-02T05:27:00.122Z",
   "source": "google",
   "location": {
     "id": "skryganova-39a",
@@ -15,14 +15,14 @@
     "attemptIndex": 0,
     "responseStatus": 200,
     "responseUrl": "https://www.google.com/maps/place/Usoseda.by/@53.9129193,27.5150361,17z/data=!4m8!3m7!1s0x46dbc5833a1f2091:0x4411c357b6b7ed94!8m2!3d53.9129193!4d27.517611!9m1!1b1!16s%2Fg%2F11n4t9ntg3?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
-    "finalUrl": "https://www.google.com/maps/place/Usoseda.by/@53.9129193,27.5150361,17z/data=!4m8!3m7!1s0x46dbc5833a1f2091:0x4411c357b6b7ed94!8m2!3d53.9129193!4d27.517611!9m1!1b1!16s%2Fg%2F11n4t9ntg3?entry=ttu&g_ep=EgoyMDI2MTAyMC4wIKXMDSoASAFQAw%3D%3D",
+    "finalUrl": "https://www.google.com/maps/place/Usoseda.by/@53.9129193,27.5150361,17z/data=!4m8!3m7!1s0x46dbc5833a1f2091:0x4411c357b6b7ed94!8m2!3d53.9129193!4d27.517611!9m1!1b1!16s%2Fg%2F11n4t9ntg3?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D",
     "title": "Usoseda.by – Google Карты",
     "consentButton": null,
     "declaredReviewCount": 7,
     "collectedReviewCount": 5,
-    "htmlBytes": 484980,
+    "htmlBytes": 484726,
     "textBytes": 4128,
-    "textHash": "b5f1422be96b60a2a078958e44ef68315e9d1bdcb6d47d573a3df16db2e6e2aa",
+    "textHash": "61c1999d83e910a03a0280e0713ed13c8a7be331ca975e9135d4f2d0c296d1f3",
     "debugFiles": {
       "html": "debug/skryganova-39a.html",
       "text": "debug/skryganova-39a.txt",
@@ -94,17 +94,6 @@
       "locationId": "skryganova-39a"
     },
     {
-      "id": "b81077fb1e701cf3",
-      "hash": "b81077fb1e701cf38b625e0af9a586c0512e523dc9b0f669e8cea1e4ba6c6c31",
-      "author": "Богдан Чижонок",
-      "authorMeta": "8 отзывов · 2 фото",
-      "rating": 5,
-      "relativeDate": "6 месяцев назад",
-      "text": "Отличный прокат инструмента в Минске! Всё быстро, удобно и по разумной цене. Инструмент выдали в хорошем состоянии, сотрудники вежливые и помогли с выбором. Остался очень доволен, при необходимости обращусь снова.",
-      "source": "google",
-      "locationId": "skryganova-39a"
-    },
-    {
       "id": "43460f9644f2d835",
       "hash": "43460f9644f2d8358050aa06f8f247b20cfb6dd76c3c0634281141d3014948f8",
       "author": "Алексей Сорока",
@@ -112,6 +101,17 @@
       "rating": 5,
       "relativeDate": "5 месяцев назад",
       "text": "Ребята супер. Помогли организовать праздник, на все выходные. Сами привезли, сами поставили ( шатер и палаточный городок) по-любому вернемся к ним!!! P.s.- удобное место, центр города, а с парковкой проблем никаких!!!",
+      "source": "google",
+      "locationId": "skryganova-39a"
+    },
+    {
+      "id": "b81077fb1e701cf3",
+      "hash": "b81077fb1e701cf38b625e0af9a586c0512e523dc9b0f669e8cea1e4ba6c6c31",
+      "author": "Богдан Чижонок",
+      "authorMeta": "8 отзывов · 2 фото",
+      "rating": 5,
+      "relativeDate": "6 месяцев назад",
+      "text": "Отличный прокат инструмента в Минске! Всё быстро, удобно и по разумной цене. Инструмент выдали в хорошем состоянии, сотрудники вежливые и помогли с выбором. Остался очень доволен, при необходимости обращусь снова.",
       "source": "google",
       "locationId": "skryganova-39a"
     },
