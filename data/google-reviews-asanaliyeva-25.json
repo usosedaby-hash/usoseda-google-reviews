@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-02T05:25:08.445Z",
+  "generatedAt": "2026-11-09T05:40:55.515Z",
   "source": "google",
   "location": {
     "id": "asanaliyeva-25",
@@ -15,14 +15,14 @@
     "attemptIndex": 0,
     "responseStatus": 200,
     "responseUrl": "https://www.google.com/maps/place/%22%D0%A3+%D1%81%D0%BE%D1%81%D0%B5%D0%B4%D0%B0%22+-+%D0%BF%D1%80%D0%BE%D0%BA%D0%B0%D1%82+%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0/@53.8407933,27.5413653,17z/data=!4m18!1m9!3m8!1s0x46dbd12f5cb6e2fd:0x3d274afc25b2b629!2zItCjINGB0L7RgdC10LTQsCIgLSDQv9GA0L7QutCw0YIg0LjQvdGB0YLRgNGD0LzQtdC90YLQsA!8m2!3d53.8407933!4d27.5439402!9m1!1b1!16s%2Fg%2F11nnr5w_3n!3m7!1s0x46dbd12f5cb6e2fd:0x3d274afc25b2b629!8m2!3d53.8407933!4d27.5439402!9m1!1b1!16s%2Fg%2F11nnr5w_3n?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
-    "finalUrl": "https://www.google.com/maps/place/%22%D0%A3+%D1%81%D0%BE%D1%81%D0%B5%D0%B4%D0%B0%22+-+%D0%BF%D1%80%D0%BE%D0%BA%D0%B0%D1%82+%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0/@53.8407933,27.5413653,17z/data=!4m18!1m9!3m8!1s0x46dbd12f5cb6e2fd:0x3d274afc25b2b629!2zItCjINGB0L7RgdC10LTQsCIgLSDQv9GA0L7QutCw0YIg0LjQvdGB0YLRgNGD0LzQtdC90YLQsA!8m2!3d53.8407933!4d27.5439402!9m1!1b1!16s%2Fg%2F11nnr5w_3n!3m7!1s0x46dbd12f5cb6e2fd:0x3d274afc25b2b629!8m2!3d53.8407933!4d27.5439402!9m1!1b1!16s%2Fg%2F11nnr5w_3n?entry=ttu&g_ep=EgoyMDI2MTAyOC4wIKXMDSoASAFQAw%3D%3D",
+    "finalUrl": "https://www.google.com/maps/place/%22%D0%A3+%D1%81%D0%BE%D1%81%D0%B5%D0%B4%D0%B0%22+-+%D0%BF%D1%80%D0%BE%D0%BA%D0%B0%D1%82+%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0/@53.8407933,27.5413653,17z/data=!4m18!1m9!3m8!1s0x46dbd12f5cb6e2fd:0x3d274afc25b2b629!2zItCjINGB0L7RgdC10LTQsCIgLSDQv9GA0L7QutCw0YIg0LjQvdGB0YLRgNGD0LzQtdC90YLQsA!8m2!3d53.8407933!4d27.5439402!9m1!1b1!16s%2Fg%2F11nnr5w_3n!3m7!1s0x46dbd12f5cb6e2fd:0x3d274afc25b2b629!8m2!3d53.8407933!4d27.5439402!9m1!1b1!16s%2Fg%2F11nnr5w_3n?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D",
     "title": "\"У соседа\" - прокат инструмента – Google Карты",
     "consentButton": null,
     "declaredReviewCount": 43,
-    "collectedReviewCount": 5,
-    "htmlBytes": 484884,
-    "textBytes": 8653,
-    "textHash": "ca61cdd49ac2551ebcfe033dcd179f7018030fa1d2f0524b9886a431829fd835",
+    "collectedReviewCount": 3,
+    "htmlBytes": 487879,
+    "textBytes": 8905,
+    "textHash": "11957438e16e063d8380c91b4cdbad4040d70e62589a3677f37ee9388d3e8b3c",
     "debugFiles": {
       "html": "debug/asanaliyeva-25.html",
       "text": "debug/asanaliyeva-25.txt",
@@ -34,8 +34,8 @@
         "ok": true,
         "title": "\"У соседа\" - прокат инструмента – Google Карты",
         "declaredReviewCount": 43,
-        "collectedReviewCount": 5,
-        "textBytes": 8653,
+        "collectedReviewCount": 3,
+        "textBytes": 8905,
         "debugFiles": {
           "html": "debug/asanaliyeva-25.html",
           "text": "debug/asanaliyeva-25.txt",
@@ -47,8 +47,8 @@
         "ok": true,
         "title": "\"У соседа\" - прокат инструмента – Google Карты",
         "declaredReviewCount": 43,
-        "collectedReviewCount": 5,
-        "textBytes": 8630,
+        "collectedReviewCount": 3,
+        "textBytes": 8882,
         "debugFiles": {
           "html": "debug/asanaliyeva-25-attempt-2.html",
           "text": "debug/asanaliyeva-25-attempt-2.txt",
@@ -60,8 +60,8 @@
         "ok": true,
         "title": "\"У соседа\" - прокат инструмента – Google Карты",
         "declaredReviewCount": 43,
-        "collectedReviewCount": 5,
-        "textBytes": 8630,
+        "collectedReviewCount": 3,
+        "textBytes": 8882,
         "debugFiles": {
           "html": "debug/asanaliyeva-25-attempt-3.html",
           "text": "debug/asanaliyeva-25-attempt-3.txt",
@@ -73,8 +73,8 @@
         "ok": true,
         "title": "\"У соседа\" - прокат инструмента – Google Карты",
         "declaredReviewCount": 43,
-        "collectedReviewCount": 5,
-        "textBytes": 8630,
+        "collectedReviewCount": 3,
+        "textBytes": 8882,
         "debugFiles": {
           "html": "debug/asanaliyeva-25-attempt-4.html",
           "text": "debug/asanaliyeva-25-attempt-4.txt",
@@ -96,17 +96,6 @@
       "locationId": "asanaliyeva-25"
     },
     {
-      "id": "9275d6e00d1279a9",
-      "hash": "9275d6e00d1279a95dbe1d46c487554ac512715735be2ad171dd4a615f65b9f5",
-      "author": "Михаил Суховей",
-      "authorMeta": "1 отзыв",
-      "rating": 5,
-      "relativeDate": "9 месяцев назад",
-      "text": "Классный прокат! Сервис на уровне! Приятно, когда сотрудники проката с пониманием относятся к загрязнениям инструмента, при возврате, и не заставляют чистить и платить за это деньги.",
-      "source": "google",
-      "locationId": "asanaliyeva-25"
-    },
-    {
       "id": "71dd8aae579331ec",
       "hash": "71dd8aae579331ec554390df5b4e1152cd821a26cd434d60c7f2596e7303e507",
       "author": "Екатерина Екатерина",
@@ -114,17 +103,6 @@
       "rating": 5,
       "relativeDate": "9 месяцев назад",
       "text": "Отличный прокат, пользуемся всей семьёй, брали бензопилу и тепловую пушку, летом брали несколько раз палатку , шатер, стол и стулья, туристическую посуду для рыбалки. Остались очень довольны, отличный чел, вовремя всё обмундирование привез , очень помог, т.к. не могли найти к этому времени ни у кого из конкурентов, всё было занято. В общем рекомендую, быстро, качественно, всё новое было",
-      "source": "google",
-      "locationId": "asanaliyeva-25"
-    },
-    {
-      "id": "d0d41fabd6afe920",
-      "hash": "d0d41fabd6afe9200c826f1536d6ead9471680d4227bcced774a4b8d81a31bec",
-      "author": "Vladimir Zaitsev",
-      "authorMeta": "1 отзыв",
-      "rating": 5,
-      "relativeDate": "11 месяцев назад",
-      "text": "Часто пользуюсь разными службами проката. Хочу отметить что из всех прокатов, именно в этом лучшее оборудование. Брал моющий пылесос Karcher Puzzi 10/1, который справился с задачей просто великолепно. Спасибо большое за хорошее отношение и хорошее обслуживание, буду вашим постоянным клиентом!!!",
       "source": "google",
       "locationId": "asanaliyeva-25"
     },
