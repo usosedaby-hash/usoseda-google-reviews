@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16T05:48:19.452Z",
+  "generatedAt": "2026-11-23T06:53:26.404Z",
   "source": "google",
   "location": {
     "id": "asanaliyeva-25",
@@ -15,14 +15,14 @@
     "attemptIndex": 0,
     "responseStatus": 200,
     "responseUrl": "https://www.google.com/maps/place/%22%D0%A3+%D1%81%D0%BE%D1%81%D0%B5%D0%B4%D0%B0%22+-+%D0%BF%D1%80%D0%BE%D0%BA%D0%B0%D1%82+%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0/@53.8407933,27.5413653,17z/data=!4m18!1m9!3m8!1s0x46dbd12f5cb6e2fd:0x3d274afc25b2b629!2zItCjINGB0L7RgdC10LTQsCIgLSDQv9GA0L7QutCw0YIg0LjQvdGB0YLRgNGD0LzQtdC90YLQsA!8m2!3d53.8407933!4d27.5439402!9m1!1b1!16s%2Fg%2F11nnr5w_3n!3m7!1s0x46dbd12f5cb6e2fd:0x3d274afc25b2b629!8m2!3d53.8407933!4d27.5439402!9m1!1b1!16s%2Fg%2F11nnr5w_3n?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
-    "finalUrl": "https://www.google.com/maps/place/%22%D0%A3+%D1%81%D0%BE%D1%81%D0%B5%D0%B4%D0%B0%22+-+%D0%BF%D1%80%D0%BE%D0%BA%D0%B0%D1%82+%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0/@53.8407933,27.5413653,17z/data=!4m18!1m9!3m8!1s0x46dbd12f5cb6e2fd:0x3d274afc25b2b629!2zItCjINGB0L7RgdC10LTQsCIgLSDQv9GA0L7QutCw0YIg0LjQvdGB0YLRgNGD0LzQtdC90YLQsA!8m2!3d53.8407933!4d27.5439402!9m1!1b1!16s%2Fg%2F11nnr5w_3n!3m7!1s0x46dbd12f5cb6e2fd:0x3d274afc25b2b629!8m2!3d53.8407933!4d27.5439402!9m1!1b1!16s%2Fg%2F11nnr5w_3n?entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D",
+    "finalUrl": "https://www.google.com/maps/place/%22%D0%A3+%D1%81%D0%BE%D1%81%D0%B5%D0%B4%D0%B0%22+-+%D0%BF%D1%80%D0%BE%D0%BA%D0%B0%D1%82+%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0/@53.8407933,27.5413653,17z/data=!4m18!1m9!3m8!1s0x46dbd12f5cb6e2fd:0x3d274afc25b2b629!2zItCjINGB0L7RgdC10LTQsCIgLSDQv9GA0L7QutCw0YIg0LjQvdGB0YLRgNGD0LzQtdC90YLQsA!8m2!3d53.8407933!4d27.5439402!9m1!1b1!16s%2Fg%2F11nnr5w_3n!3m7!1s0x46dbd12f5cb6e2fd:0x3d274afc25b2b629!8m2!3d53.8407933!4d27.5439402!9m1!1b1!16s%2Fg%2F11nnr5w_3n?entry=ttu&g_ep=EgoyMDI2MTExOC4xIKXMDSoASAFQAw%3D%3D",
     "title": "\"У соседа\" - прокат инструмента – Google Карты",
     "consentButton": null,
     "declaredReviewCount": 43,
-    "collectedReviewCount": 3,
-    "htmlBytes": 492005,
-    "textBytes": 12382,
-    "textHash": "92bfe4bd7c6f09bfd212bfecf33d7c876862a2ab007b5ccc09dd38e1254ccebf",
+    "collectedReviewCount": 5,
+    "htmlBytes": 496659,
+    "textBytes": 12364,
+    "textHash": "ffc60568a6b2d5ce4c04cf95a58cc163e31f530471110a8fd6898642b22096b4",
     "debugFiles": {
       "html": "debug/asanaliyeva-25.html",
       "text": "debug/asanaliyeva-25.txt",
@@ -34,8 +34,8 @@
         "ok": true,
         "title": "\"У соседа\" - прокат инструмента – Google Карты",
         "declaredReviewCount": 43,
-        "collectedReviewCount": 3,
-        "textBytes": 12382,
+        "collectedReviewCount": 5,
+        "textBytes": 12364,
         "debugFiles": {
           "html": "debug/asanaliyeva-25.html",
           "text": "debug/asanaliyeva-25.txt",
@@ -47,8 +47,8 @@
         "ok": true,
         "title": "\"У соседа\" - прокат инструмента – Google Карты",
         "declaredReviewCount": 43,
-        "collectedReviewCount": 3,
-        "textBytes": 12359,
+        "collectedReviewCount": 5,
+        "textBytes": 12341,
         "debugFiles": {
           "html": "debug/asanaliyeva-25-attempt-2.html",
           "text": "debug/asanaliyeva-25-attempt-2.txt",
@@ -60,8 +60,8 @@
         "ok": true,
         "title": "\"У соседа\" - прокат инструмента – Google Карты",
         "declaredReviewCount": 43,
-        "collectedReviewCount": 3,
-        "textBytes": 12359,
+        "collectedReviewCount": 5,
+        "textBytes": 12341,
         "debugFiles": {
           "html": "debug/asanaliyeva-25-attempt-3.html",
           "text": "debug/asanaliyeva-25-attempt-3.txt",
@@ -73,8 +73,8 @@
         "ok": true,
         "title": "\"У соседа\" - прокат инструмента – Google Карты",
         "declaredReviewCount": 43,
-        "collectedReviewCount": 3,
-        "textBytes": 12359,
+        "collectedReviewCount": 5,
+        "textBytes": 12341,
         "debugFiles": {
           "html": "debug/asanaliyeva-25-attempt-4.html",
           "text": "debug/asanaliyeva-25-attempt-4.txt",
@@ -84,6 +84,17 @@
     ]
   },
   "reviews": [
+    {
+      "id": "e45675901289d203",
+      "hash": "e45675901289d2030adf7aaf0a589805312220cd3e3658601649a2eb3c581597",
+      "author": "The Nikota",
+      "authorMeta": "2 отзыва",
+      "rating": 5,
+      "relativeDate": "месяц назад",
+      "text": "Постоянно берем с отцом разные инструменты в аренду, уже так давно пользуемся вашими услугами, что захотелось этим поделиться. Очень приятный и вежливый персонал и огромная куча разных инструментов. Цены адекватные и вполне устраивают. Спасибо за ваш сервис, будем и дальше брать только у вас.",
+      "source": "google",
+      "locationId": "asanaliyeva-25"
+    },
     {
       "id": "40af167c78630f69",
       "hash": "40af167c78630f69828aafc709628f770a4fe3c6095ad1e55f5f0c86cbffd71c",
@@ -96,23 +107,34 @@
       "locationId": "asanaliyeva-25"
     },
     {
-      "id": "0d5bf845d6045f53",
-      "hash": "0d5bf845d6045f53c5982b1ace5c051ab7ae3523f15bfe190cd2dbbd25e43e6c",
+      "id": "43b0b6d7ef77ca1f",
+      "hash": "43b0b6d7ef77ca1f1c3036da6074eb144d46e78206b1d62cfcd26195ec2708fb",
       "author": "Р Р",
       "authorMeta": "5 отзывов",
       "rating": 5,
-      "relativeDate": "месяц назад",
+      "relativeDate": "2 месяца назад",
       "text": "Отдельный «привет» этой организации за обращение с персональными данными клиентов. О существовании некоего «чёрного списка» с моими данными я узнал не от вас, а В ДРУГОМ ПРОКАТЕ. То есть информация обо мне каким-то образом покинула пределы вашей организации и стала доступна посторонним коммерческим организациям. Согласия на распространение моих персональных данных по прокатам города, создание каких-либо общих «чёрных списков» и передачу сведений обо мне третьим лицам я вам НЕ ДАВАЛ. Поэтому теперь разговор будет уже не на уровне отзывов. В ваш адрес будет направлено официальное требование предоставить информацию: — какие мои персональные данные вы храните и обрабатываете; — кому конкретно они предоставлялись; — когда и в каком объёме; — на каком правовом основании; — откуда появился этот «чёрный список» и кто имеет к нему доступ. После получения ответа либо отказа отвечать соответствующие материалы будут направлены в Национальный центр защиты персональных данных Республики Беларусь для правовой оценки ваших действий. Для понимания серьёзности вопроса: законодательством Республики Беларусь предусмотрена административная ответственность за незаконное предоставление и распространение персональных данных, а санкции за умышленное незаконное распространение могут достигать 200 базовых величин. Если выяснится, что вместе с моими персональными данными третьим лицам распространялись ещё и сведения, не соответствующие действительности и порочащие мою репутацию, вопрос будет рассматриваться отдельно уже с точки зрения защиты чести, достоинства и деловой репутации, опровержения распространённых сведений и возмещения причинённого вреда. Поэтому совет руководству: прямо сейчас выясните, где находятся мои данные, кто их туда передал и кому они уже успели разойтись. Удалить запись у себя после публикации этого отзыва и сделать вид, что ничего не происходило, проблему уже не решит. Факт того, что сторонняя организация располагала информацией обо мне, мне уже известен. Теперь я хочу официальный ответ: КТО передал мои персональные данные другой организации, КАКИЕ именно данные были переданы и НА КАКОМ ЗАКОННОМ ОСНОВАНИИ. А дальше пусть законность вашего «чёрного списка» оценивают не его создатели.",
       "source": "google",
       "locationId": "asanaliyeva-25"
     },
     {
-      "id": "71dd8aae579331ec",
-      "hash": "71dd8aae579331ec554390df5b4e1152cd821a26cd434d60c7f2596e7303e507",
+      "id": "2de0d4161302a758",
+      "hash": "2de0d4161302a7581439670b4e7b7e55fb6d3547b6068b18749baa105b51d4f3",
+      "author": "Людмила",
+      "authorMeta": "1 отзыв",
+      "rating": 5,
+      "relativeDate": "месяц назад",
+      "text": "Брала у ребят пароочиститель- качественный инструмент, всё вовремя и по высшему разряду, Обязательно обращусь ещё. Рекомендую всем,",
+      "source": "google",
+      "locationId": "asanaliyeva-25"
+    },
+    {
+      "id": "82769da40e5e9f84",
+      "hash": "82769da40e5e9f844cfe0da3cb7833cae903ebda69d5a9bb330b96e97e1ade6d",
       "author": "Екатерина Екатерина",
       "authorMeta": "2 отзыва",
       "rating": 5,
-      "relativeDate": "9 месяцев назад",
+      "relativeDate": "10 месяцев назад",
       "text": "Отличный прокат, пользуемся всей семьёй, брали бензопилу и тепловую пушку, летом брали несколько раз палатку , шатер, стол и стулья, туристическую посуду для рыбалки. Остались очень довольны, отличный чел, вовремя всё обмундирование привез , очень помог, т.к. не могли найти к этому времени ни у кого из конкурентов, всё было занято. В общем рекомендую, быстро, качественно, всё новое было",
       "source": "google",
       "locationId": "asanaliyeva-25"
