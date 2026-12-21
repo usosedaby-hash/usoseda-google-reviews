@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:27:14.442Z",
+  "generatedAt": "2026-12-21T04:56:35.283Z",
   "source": "google",
   "location": {
     "id": "skryganova-39a",
@@ -15,14 +15,14 @@
     "attemptIndex": 0,
     "responseStatus": 200,
     "responseUrl": "https://www.google.com/maps/place/Usoseda.by/@53.9129193,27.5150361,17z/data=!4m8!3m7!1s0x46dbc5833a1f2091:0x4411c357b6b7ed94!8m2!3d53.9129193!4d27.517611!9m1!1b1!16s%2Fg%2F11n4t9ntg3?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
-    "finalUrl": "https://www.google.com/maps/place/Usoseda.by+%E2%80%94+%D0%BF%D1%80%D0%BE%D0%BA%D0%B0%D1%82+%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0+%D0%BD%D0%B0+%D0%A1%D0%BA%D1%80%D1%8B%D0%B3%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0/@53.9129193,27.5150361,17z/data=!4m8!3m7!1s0x46dbc5833a1f2091:0x4411c357b6b7ed94!8m2!3d53.9129193!4d27.517611!9m1!1b1!16s%2Fg%2F11n4t9ntg3?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "finalUrl": "https://www.google.com/maps/place/Usoseda.by+%E2%80%94+%D0%BF%D1%80%D0%BE%D0%BA%D0%B0%D1%82+%D0%B8%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0+%D0%BD%D0%B0+%D0%A1%D0%BA%D1%80%D1%8B%D0%B3%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0/@53.9129193,27.5150361,17z/data=!4m8!3m7!1s0x46dbc5833a1f2091:0x4411c357b6b7ed94!8m2!3d53.9129193!4d27.517611!9m1!1b1!16s%2Fg%2F11n4t9ntg3?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
     "title": "Usoseda.by — прокат инструмента на Скрыганова – Google Карты",
     "consentButton": null,
-    "declaredReviewCount": 8,
+    "declaredReviewCount": 7,
     "collectedReviewCount": 5,
-    "htmlBytes": 500406,
-    "textBytes": 4871,
-    "textHash": "384902a84260ed574eaa93c63700618d5954ec29f4cefa5c6b9d5a6fd7e795fb",
+    "htmlBytes": 500373,
+    "textBytes": 4903,
+    "textHash": "a37bb3a4f6439a5b6e4614495a008ed8fa578aaa78f1613ba11af9e3bed75593",
     "debugFiles": {
       "html": "debug/skryganova-39a.html",
       "text": "debug/skryganova-39a.txt",
@@ -33,9 +33,9 @@
         "url": "https://www.google.com/maps/place/Usoseda.by/@53.9129193,27.5150361,17z/data=!4m8!3m7!1s0x46dbc5833a1f2091:0x4411c357b6b7ed94!8m2!3d53.9129193!4d27.517611!9m1!1b1!16s%2Fg%2F11n4t9ntg3?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
         "ok": true,
         "title": "Usoseda.by — прокат инструмента на Скрыганова – Google Карты",
-        "declaredReviewCount": 8,
+        "declaredReviewCount": 7,
         "collectedReviewCount": 5,
-        "textBytes": 4871,
+        "textBytes": 4903,
         "debugFiles": {
           "html": "debug/skryganova-39a.html",
           "text": "debug/skryganova-39a.txt",
@@ -46,9 +46,9 @@
         "url": "https://www.google.com/maps/place/Usoseda.by/@53.9129193,27.5150361,17z/data=!4m8!3m7!1s0x46dbc5833a1f2091:0x4411c357b6b7ed94!8m2!3d53.9129193!4d27.517611!9m1!1b1!16s%2Fg%2F11n4t9ntg3?entry=ttu&hl=ru&gl=by",
         "ok": true,
         "title": "Usoseda.by — прокат инструмента на Скрыганова – Google Карты",
-        "declaredReviewCount": 8,
+        "declaredReviewCount": 7,
         "collectedReviewCount": 5,
-        "textBytes": 4848,
+        "textBytes": 4880,
         "debugFiles": {
           "html": "debug/skryganova-39a-attempt-2.html",
           "text": "debug/skryganova-39a-attempt-2.txt",
@@ -59,9 +59,9 @@
         "url": "https://www.google.com/maps?cid=4904916250678259092&hl=ru&gl=by",
         "ok": true,
         "title": "Usoseda.by — прокат инструмента на Скрыганова – Google Карты",
-        "declaredReviewCount": 8,
+        "declaredReviewCount": 7,
         "collectedReviewCount": 5,
-        "textBytes": 4848,
+        "textBytes": 4880,
         "debugFiles": {
           "html": "debug/skryganova-39a-attempt-3.html",
           "text": "debug/skryganova-39a-attempt-3.txt",
@@ -79,17 +79,6 @@
       "rating": 5,
       "relativeDate": "7 месяцев назад",
       "text": "Очень классный прокат. Удобное расположение, спокойно можно припарковаться. Вежливый персонал. Брал в аренду культиватор Asilok, сотрудник проката всё рассказал, объяснил и помог загрузить. Брал в пятницу, вернул в понедельник с утра, а заплатил за двое суток. В общем отличное место, буду постоянным клиентом.",
-      "source": "google",
-      "locationId": "skryganova-39a"
-    },
-    {
-      "id": "9a2cfaa2054bbfe7",
-      "hash": "9a2cfaa2054bbfe74ac5e13ea2ecb421a3fcddc3bac1f39543844cef7562232a",
-      "author": "Георгий Замотин",
-      "authorMeta": "7 отзывов",
-      "rating": 5,
-      "relativeDate": "месяц назад",
-      "text": "Очень хороший и свежий прокат, недавно открылись, всё новое.",
       "source": "google",
       "locationId": "skryganova-39a"
     },
@@ -123,6 +112,17 @@
       "rating": 5,
       "relativeDate": "7 месяцев назад",
       "text": "Ребята супер. Помогли организовать праздник, на все выходные. Сами привезли, сами поставили ( шатер и палаточный городок) по-любому вернемся к ним!!! P.s.- удобное место, центр города, а с парковкой проблем никаких!!!",
+      "source": "google",
+      "locationId": "skryganova-39a"
+    },
+    {
+      "id": "89a236869a3d4c8d",
+      "hash": "89a236869a3d4c8d1775b9ec4694d2b304b0ced7b5c2407194d209fed999c731",
+      "author": "Anton Miklushov",
+      "authorMeta": "1 отзыв",
+      "rating": 5,
+      "relativeDate": "7 месяцев назад",
+      "text": "Отличный прокат, инструмент в отличном состоянии, хорошее и быстрое обслуживание!!!!",
       "source": "google",
       "locationId": "skryganova-39a"
     }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:28:09.510Z",
+  "generatedAt": "2026-12-21T04:57:30.637Z",
   "ok": true,
   "launchError": null,
   "runner": {
@@ -38,7 +38,7 @@
       "name": "Минск, ул. Скрыганова 39А",
       "ok": true,
       "error": null,
-      "declaredReviewCount": 8,
+      "declaredReviewCount": 7,
       "collectedReviewCount": 5,
       "sourceUrl": "https://www.google.com/maps/place/Usoseda.by/@53.9129193,27.5150361,17z/data=!4m8!3m7!1s0x46dbc5833a1f2091:0x4411c357b6b7ed94!8m2!3d53.9129193!4d27.517611!9m1!1b1!16s%2Fg%2F11n4t9ntg3?entry=ttu&g_ep=EgoyMDI2MDYyNC4wIKXMDSoASAFQAw%3D%3D",
       "sourceFileUrl": "https://raw.githubusercontent.com/usosedaby-hash/usoseda-google-reviews/main/data/google-reviews-skryganova-39a.json",
